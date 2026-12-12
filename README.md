@@ -130,7 +130,19 @@ Individual events and webhooks the provider emits.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Wechat Agentic Access](https://apis.io/agentic-access/wechat/wechat-agentic-access/)
+- [WeChat Agentic Access](https://apis.io/agentic-access/wechat/wechat-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [WeChatError](https://apis.io/schemas/wechat/wechat-we-chat-error/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Wechat Context](https://apis.io/jsonld/wechat/wechat-context/)
 
 #### Collections (4)
 
@@ -141,17 +153,26 @@ Postman and Open Collection request collections.
 - [WeChat Mini Program Server API (subset) Access Token Login API](https://apis.io/collections/wechat/open-wechat-login-api/)
 - [WeChat Mini Program Server API (subset) Access Token User Information API](https://apis.io/collections/wechat/open-wechat-user-information-api/)
 
-#### Governance rules (1)
+#### Overlays (3)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [WeChat Access Token Api Phrasing Overlay](https://apis.io/overlays/wechat/wechat-access-token-api-phrasing-overlay/)
+- [WeChat Login Api Phrasing Overlay](https://apis.io/overlays/wechat/wechat-login-api-phrasing-overlay/)
+- [WeChat User Information Api Phrasing Overlay](https://apis.io/overlays/wechat/wechat-user-information-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [WeChat — asyncapi rules](https://apis.io/rules/wechat/wechat-asyncapi-spectral-rules/)
+- [WeChat API Rules](https://apis.io/rules/wechat/wechat-rules/)
 
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Wechat Domain Security](https://apis.io/security/wechat/wechat-domain-security/)
+- [WeChat Domain Security](https://apis.io/security/wechat/wechat-domain-security/)
 
 ## Where to find this API
 
@@ -168,18 +189,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 50.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 45.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 56.5 |
+| Contract quality | 58.1 |
 | Contract governance | 13.6 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 85.7 |
-| Access clarity | 57.1 |
+| Access clarity | 34.8 |
 
-**Agent readiness 24.2** — agent-aware
+**Agent readiness 23.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -192,7 +213,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | — |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -204,8 +225,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 17.9** — Payments
+**Regulatory alignment 12.5** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/wechat/](https://apis.io/providers/wechat/).
 
