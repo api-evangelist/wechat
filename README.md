@@ -95,10 +95,11 @@ Everything profiled for WeChat is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
+- [Wechat Webhooks](https://apis.io/asyncapis/wechat/wechat-webhooks/)
 - [WeChat Webhooks (Official Accounts, WeChat Pay APIv3, WeCom)](https://apis.io/asyncapis/wechat/wechat-webhooks-asyncapi/)
 
 #### Event channels (20)
@@ -168,11 +169,18 @@ Spectral rulesets for the provider's contracts.
 - [WeChat — asyncapi rules](https://apis.io/rules/wechat/wechat-asyncapi-spectral-rules/)
 - [WeChat API Rules](https://apis.io/rules/wechat/wechat-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [WeChat Authentication](https://apis.io/security/wechat/wechat-authentication/)
 - [WeChat Domain Security](https://apis.io/security/wechat/wechat-domain-security/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [WeChat Rate Limits](https://apis.io/rate-limits/wechat/wechat-rate-limits/)
 
 ## Where to find this API
 
